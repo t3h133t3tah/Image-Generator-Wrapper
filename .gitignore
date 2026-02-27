@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ComfyUI
+ComfyUI/
+ComfyUI.zip
+
+# Generated files
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+outputs/*.webp
+outputs/*.json
+outputs/*.mp3
+outputs/*.wav
+
+# Logs
+comfyui_startup.log
+generation_logs.txt
+*.log
+
+# Models (already moved to S: drive)
+# SDXL models
+*.safetensors
+*.ckpt
+*.pt
